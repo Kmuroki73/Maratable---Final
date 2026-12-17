@@ -14,7 +14,6 @@ Set these for Production (and Preview while testing):
 
 Recipients are fixed server-side to:
 - info@maratablegroup.com
-- e.nyiva@maratablegroup.com
 
 ## Cloudflare Turnstile
 
@@ -27,10 +26,10 @@ Verify the sending domain or sender identity in SMTP2GO. Publish the exact SPF/D
 ## Test after deployment
 
 1. Submit a real contact enquiry and complete Turnstile.
-2. Confirm SMTP2GO reports the message accepted (one send to each recipient).
-3. Confirm both inboxes receive it: info@maratablegroup.com and maya@maratablegroup.com.
+2. Confirm SMTP2GO reports the message accepted (one send to the configured recipient).
+3. Confirm the configured recipient inbox receives it: info@maratablegroup.com.
 4. Reply to the message and verify Reply-To goes to the visitor's submitted address.
 5. Submit without CAPTCHA and with an invalid token; both must be rejected.
 6. Test a valid CAPTCHA followed by a second submission using the same token; the second must fail because Turnstile tokens are single-use.
 
-An SMTP2GO API acceptance is not the same as final inbox delivery. Confirm both inboxes and check SMTP2GO activity/bounce logs.
+An SMTP2GO API acceptance is not the same as final inbox delivery. Confirm the configured recipient inbox and check SMTP2GO activity/bounce logs.

@@ -113,9 +113,7 @@
     document.querySelectorAll('.nav-dropdown, .drawer details').forEach(sortLinks);
 
     document.querySelectorAll('.footer-grid > div:not(.footer-brand-col)').forEach(column => {
-      const items = Array.from(column.children).filter(child =>
-        child.tagName === 'A' || child.classList.contains('footer-locations')
-      );
+      const items = Array.from(column.children).filter(child => child.tagName === 'A');
       const cta = items.find(item => item.classList.contains('nav-cta'));
       const sortable = items.filter(item => item !== cta);
       sortable.sort((a, b) => a.textContent.trim().localeCompare(b.textContent.trim(), lang, { sensitivity: 'base' }));

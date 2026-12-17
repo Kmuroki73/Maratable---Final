@@ -1,7 +1,7 @@
 const WINDOW_MS = 60_000;
 const MAX_REQUESTS = 5;
 const requests = new Map();
-const RECIPIENTS = ['info@maratablegroup.com', 'e.nyiva@maratablegroup.com'];
+const RECIPIENTS = ['info@maratablegroup.com'];
 
 function sendJson(res, status, payload) {
   res.status(status).setHeader('Content-Type', 'application/json; charset=utf-8');

@@ -1,7 +1,7 @@
 # MaraTable final release checklist — 16 November 2026
 
 ## Requested refinements
-- [x] Contact card label changed to **Reach Out To Us**; card, phone, email, WhatsApp, locations and contact form preserved.
+- [x] Contact card label changed to **Reach Out To Us**; card, phone, email, WhatsApp and contact form preserved; city and office-location labels removed site-wide.
 - [x] Main navigation typography and spacing retained at the larger Nov 16 settings.
 - [x] Dropdown items are alphabetically ordered in the HTML and re-sorted for the active language by `i18n.js`.
 - [x] Dropdown typography retained at the larger Nov 16 setting.
@@ -11,8 +11,9 @@
 - [x] Healthy Kids image and alt text updated on both the homepage and dedicated page, including the social preview image.
 - [x] Steven Saltzmann listed as **Board Member**; description limited to sharing his experience and providing guidance.
 - [x] Kunde product section continues to use the existing dedicated kunde product photograph.
-- [x] Germany-facing international supply SEO metadata retained.
 - [x] Existing SMTP2GO/contact API, Turnstile and contact form submission flow left unchanged.
+
+- [x] Esther Nyiva’s profile updated to “Leading daily operations across MaraTable Group”; Nashipai Mara references and direct email details removed.
 
 ## Verification
 - [x] Repository source checked against the agreed scope before editing.
