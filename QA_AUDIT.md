@@ -11,14 +11,14 @@
 - [x] Healthy Kids image and alt text updated on both the homepage and dedicated page, including the social preview image.
 - [x] Steven Saltzmann listed as **Board Member**; description limited to sharing his experience and providing guidance.
 - [x] Kunde product section continues to use the existing dedicated kunde product photograph.
-- [x] Existing SMTP2GO/contact API, Turnstile and contact form submission flow left unchanged.
+- [x] SMTP2GO, Turnstile and contact form submission flow retained; contact enquiries are routed only to `info@maratablegroup.com`.
 
 - [x] Esther Nyiva’s profile updated to “Leading daily operations across MaraTable Group”; Nashipai Mara references and direct email details removed.
 
 ## Verification
 - [x] Repository source checked against the agreed scope before editing.
 - [x] Exact replacement assertions passed for all targeted text changes.
-- [x] No edits made to the contact API, environment variables or email delivery code.
+- [x] Contact API recipient list updated to remove Esther Nyiva’s direct email address; environment variables and Turnstile validation remain unchanged.
 - [x] Existing alphabetical dropdown sorting logic retained.
 - [x] Existing live email delivery was reported successful by the site owner before this final refinement.
 
